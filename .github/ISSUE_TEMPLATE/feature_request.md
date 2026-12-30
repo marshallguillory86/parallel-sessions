@@ -18,4 +18,4 @@ labels: enhancement
 
 ## Scope note
 
-This project is intentionally small. Features that auto-launch terminals, auto-merge PRs, or do task decomposition are out of scope by design (see `CONTRIBUTING.md`).
+This tool is intentionally small. Features that auto-launch terminals, auto-merge PRs, or do task decomposition are out of scope by design (see `CONTRIBUTING.md`).

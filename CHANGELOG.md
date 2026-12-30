@@ -1,8 +1,16 @@
 # Changelog
 
-All notable changes to this project will be documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+All notable changes to parallel-sessions are recorded in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+### Changed
+
+- A pull request runs the tests once, on Python 3.11. Python 3.11, 3.12 and 3.13 are tested when a release is tagged.
+
+### Added
+
+- Product intent, architecture, decisions and specification, under `docs/`.
 
 ## [0.1.0] — 2026-05-14
 
