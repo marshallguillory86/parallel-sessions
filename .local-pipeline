@@ -1,0 +1,2 @@
+# The local pipeline run before every push: CI's lint and tests, on one Python version.
+uv run --no-project --with-editable '.[dev]' ruff check src tests && uv run --no-project --with-editable '.[dev]' python -m pytest -q -p no:cacheprovider
